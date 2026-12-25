@@ -1,0 +1,66 @@
+name: Importer le nouveau modpack Aeterna
+on:
+  push:
+    branches: [modpack/nouveau]
+    paths: [import-modpack.json]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: mods-aeterna-v2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer la release de dépôt
+        id: source
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "Aeterna - Nouveau modpack" --notes "Catalogue de 102 mods fourni pour Aeterna."
+          fi
+          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq 'aeterna-mods-nouveau.zip'; then
+            gh release download "$TAG" --pattern 'aeterna-mods-nouveau.zip' --dir staging
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Déposer aeterna-mods-nouveau.zip dans la release brouillon puis relancer l'import."
+          fi
+      - name: Vérifier et préparer les fichiers
+        if: steps.source.outputs.ready == 'true'
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          manifest = json.loads(pathlib.Path('manifest/manifest.json').read_text())
+          records = manifest['files']
+          if len(records) != 102:
+              raise SystemExit('Nombre de fichiers inattendu')
+          out = pathlib.Path('release-files')
+          out.mkdir()
+          with zipfile.ZipFile('staging/aeterna-mods-nouveau.zip') as archive:
+              names = [x.filename for x in archive.infolist() if not x.is_dir()]
+              expected = [pathlib.PurePosixPath(r['path']).name for r in records]
+              if len(names) != len(expected) or set(names) != set(expected):
+                  raise SystemExit('La liste du ZIP ne correspond pas au manifeste')
+              for r, name in zip(records, expected):
+                  data = archive.read(name)
+                  if len(data) != r['size'] or hashlib.sha1(data).hexdigest() != r['sha1']:
+                      raise SystemExit('Empreinte incorrecte : ' + name)
+                  (out / ('mod-' + r['sha1'] + '.jar')).write_bytes(data)
+          PY
+      - name: Publier les fichiers vérifiés
+        if: steps.source.outputs.ready == 'true'
+        run: |
+          gh release upload "$TAG" release-files/*.jar --clobber
+          gh release view "$TAG" --json assets > assets.json
+          python3 - <<'PY'
+          import json, pathlib
+          records = json.loads(pathlib.Path('manifest/manifest.json').read_text())['files']
+          assets = {x['name']: x['size'] for x in json.loads(pathlib.Path('assets.json').read_text())['assets']}
+          for r in records:
+              if assets.get('mod-' + r['sha1'] + '.jar') != r['size']:
+                  raise SystemExit('Asset manquant ou taille incorrecte : ' + r['path'])
+          PY
+          gh release edit "$TAG" --draft=false
