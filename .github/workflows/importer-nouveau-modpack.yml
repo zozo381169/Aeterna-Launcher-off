@@ -21,12 +21,12 @@ jobs:
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "Aeterna - Nouveau modpack" --notes "Catalogue de 102 mods fourni pour Aeterna."
           fi
-          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq 'aeterna-mods-nouveau.zip'; then
-            gh release download "$TAG" --pattern 'aeterna-mods-nouveau.zip' --dir staging
+          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq 'mods.zip'; then
+            gh release download "$TAG" --pattern 'mods.zip' --dir staging
             echo "ready=true" >> "$GITHUB_OUTPUT"
           else
             echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "Déposer aeterna-mods-nouveau.zip dans la release brouillon puis relancer l'import."
+            echo "Déposer mods.zip dans la release brouillon puis relancer l'import."
           fi
       - name: Vérifier et préparer les fichiers
         if: steps.source.outputs.ready == 'true'
@@ -39,13 +39,20 @@ jobs:
               raise SystemExit('Nombre de fichiers inattendu')
           out = pathlib.Path('release-files')
           out.mkdir()
-          with zipfile.ZipFile('staging/aeterna-mods-nouveau.zip') as archive:
-              names = [x.filename for x in archive.infolist() if not x.is_dir()]
-              expected = [pathlib.PurePosixPath(r['path']).name for r in records]
-              if len(names) != len(expected) or set(names) != set(expected):
-                  raise SystemExit('La liste du ZIP ne correspond pas au manifeste')
-              for r, name in zip(records, expected):
-                  data = archive.read(name)
+          with zipfile.ZipFile('staging/mods.zip') as archive:
+              entries = [x for x in archive.infolist() if not x.is_dir() and x.filename.lower().endswith('.jar')]
+              by_name = {}
+              for entry in entries:
+                  name = pathlib.PurePosixPath(entry.filename.replace('\\', '/')).name
+                  if name in by_name:
+                      raise SystemExit('Nom en double : ' + name)
+                  by_name[name] = entry
+              expected = {pathlib.PurePosixPath(r['path']).name for r in records}
+              if set(by_name) != expected:
+                  raise SystemExit('La liste du ZIP ne correspond pas au manifeste. Manquants : ' + str(sorted(expected - set(by_name))) + ' ; supplémentaires : ' + str(sorted(set(by_name) - expected)))
+              for r in records:
+                  name = pathlib.PurePosixPath(r['path']).name
+                  data = archive.read(by_name[name])
                   if len(data) != r['size'] or hashlib.sha1(data).hexdigest() != r['sha1']:
                       raise SystemExit('Empreinte incorrecte : ' + name)
                   (out / ('mod-' + r['sha1'] + '.jar')).write_bytes(data)
