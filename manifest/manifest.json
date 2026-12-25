@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.28",
+  "modpackVersion": "1.0.29",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -9,726 +9,619 @@
   },
   "files": [
     {
-      "path": "mods/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
-      "size": 1144128,
-      "sha1": "aef9a8ebdf0be50b6bd8da8ab4153f5085f71a80"
-    },
-    {
-      "path": "mods/cupboard-1.20.1-3.9.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/cupboard-1.20.1-3.9.jar",
-      "size": 31724,
-      "sha1": "b44f4d66a62f2accca149b22a5418b9c92c6c9cc"
-    },
-    {
-      "path": "mods/dynamiclights-1.20.1.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/dynamiclights-1.20.1.2.jar",
-      "size": 49564,
-      "sha1": "19a5b772e1b6ca15cca8db6f201884459f37a173"
-    },
-    {
-      "path": "mods/easy_npc-forge-1.20.1-7.4.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/easy_npc-forge-1.20.1-7.4.1.jar",
-      "size": 2270248,
-      "sha1": "4c2cd233e307a5a6aed7860eaf1947c7686b349c"
-    },
-    {
-      "path": "mods/easy_npc_bundle-forge-1.20.1-7.4.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/easy_npc_bundle-forge-1.20.1-7.4.1.jar",
-      "size": 25438,
-      "sha1": "cee00e8d676c1f71c6182100687570544a29e3cd"
-    },
-    {
-      "path": "mods/easy_npc_config_ui-forge-1.20.1-7.4.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/easy_npc_config_ui-forge-1.20.1-7.4.1.jar",
-      "size": 978860,
-      "sha1": "061a7f6b5c3eba30846919dc567482c5da67733d"
-    },
-    {
-      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/embeddium-0.3.31%2Bmc1.20.1.jar",
-      "size": 1320675,
-      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
-    },
-    {
-      "path": "mods/epic-knights-1.20.1-forge-10.11.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/epic-knights-1.20.1-forge-10.11.jar",
-      "size": 2913733,
-      "sha1": "b76f56523dcde7ae30f4a3c299b1d104348b92eb"
-    },
-    {
-      "path": "mods/epic-knights-addon-1.20.x-forge-2.6.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/epic-knights-addon-1.20.x-forge-2.6.jar",
-      "size": 2012821,
-      "sha1": "c5d284743d3d59a7ca4cdfdf42e4a01afb10e146"
-    },
-    {
-      "path": "mods/epic-knights-antique-legacy-1.20.x-forge-1.13.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/epic-knights-antique-legacy-1.20.x-forge-1.13.jar",
-      "size": 5434731,
-      "sha1": "de812ad140b67bbace4ef7be33e035c7e1beca89"
-    },
-    {
-      "path": "mods/epic-knights-slavic-armory-1.20.x-forge-2.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/epic-knights-slavic-armory-1.20.x-forge-2.1.jar",
-      "size": 1007892,
-      "sha1": "e54539d7eee96e5441db89ac580bcb4fc3ae534a"
-    },
-    {
-      "path": "mods/epichunt-forge-1.4.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/epichunt-forge-1.4.2.jar",
-      "size": 4345866,
-      "sha1": "d0e22581436d096f4d59e2b3822dcf7e4ca15ccf"
-    },
-    {
-      "path": "mods/expandability-9.0.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/expandability-9.0.4.jar",
-      "size": 80765,
-      "sha1": "2ea3c2ec654e11a5548f33d0d733aa6ecd9a0d6d"
-    },
-    {
-      "path": "mods/fantasy_armor-forge-1.2.4-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/fantasy_armor-forge-1.2.4-1.20.1.jar",
-      "size": 544856,
-      "sha1": "546cf8e9e7d047792c01f66e8c50d1e475fd1aad"
-    },
-    {
-      "path": "mods/fantasy_weapons-forge-0.4-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/fantasy_weapons-forge-0.4-1.20.1.jar",
-      "size": 592319,
-      "sha1": "a2baf193c557e742cd00d314b9061e2848b7f24a"
-    },
-    {
-      "path": "mods/FarmersDelight-1.20.1-1.3.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/FarmersDelight-1.20.1-1.3.2.jar",
-      "size": 3313327,
-      "sha1": "397763ae36dc2e0f526e0338c875850437580157"
-    },
-    {
-      "path": "mods/fragmentum-forge-1.20.1-1.5.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/fragmentum-forge-1.20.1-1.5.2.jar",
-      "size": 2737065,
-      "sha1": "d90de61cab08194a606246f1ac7677cebfcb7c59"
-    },
-    {
-      "path": "mods/ftb-library-forge-2001.2.13.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/ftb-library-forge-2001.2.13.jar",
-      "size": 780558,
-      "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e"
-    },
-    {
-      "path": "mods/ftb-quests-forge-2001.4.22.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/289412/files/8078538/download",
-      "size": 1255469,
-      "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa"
-    },
-    {
-      "path": "mods/ftb-teams-forge-2001.3.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/ftb-teams-forge-2001.3.2.jar",
-      "size": 252579,
-      "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e"
-    },
-    {
-      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/geckolib-forge-1.20.1-4.8.4.jar",
-      "size": 1038209,
-      "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d"
-    },
-    {
-      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/GlitchCore-forge-1.20.1-0.0.1.1.jar",
-      "size": 87550,
-      "sha1": "1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7"
-    },
-    {
-      "path": "mods/hammers-2.0-forge-1.20.1 (1).jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/hammers-2.0-forge-1.20.1.1.jar",
-      "size": 154424,
-      "sha1": "39c8859401ff5905a861cd917b3054e36e563470"
-    },
-    {
-      "path": "mods/immersive_furniture-forge-0.3.3+1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/immersive_furniture-forge-0.3.3%2B1.20.1.jar",
-      "size": 988737,
-      "sha1": "4e7a47513025ab597f5894aa48575a29e686f434"
-    },
-    {
-      "path": "mods/immersive_melodies-0.6.1+1.20.1-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/immersive_melodies-0.6.1%2B1.20.1-forge.jar",
-      "size": 5517554,
-      "sha1": "4b2f3f2ec9449ecaf5edd8b7a48bec854105c645"
-    },
-    {
-      "path": "mods/immersive_paintings-0.6.13+1.20.1-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/immersive_paintings-0.6.13%2B1.20.1-forge.jar",
-      "size": 4856103,
-      "sha1": "3f2a668f2235a6a908fde545d140013456b5412f"
-    },
-    {
-      "path": "mods/jei-1.20.1-forge-15.20.0.106.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/jei-1.20.1-forge-15.20.0.106.jar",
-      "size": 1379220,
-      "sha1": "77928d15d797663846cba44de8f79e4e4c5fdbb7"
-    },
-    {
-      "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "size": 625185,
-      "sha1": "2019d821bed9071daabed43979433a5473ceee49"
-    },
-    {
-      "path": "mods/Legendary Armory 1.5.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Legendary.Armory.1.5.3.jar",
-      "size": 5686202,
-      "sha1": "41ebe31d168d39b9ebf55df7e368bbaa2ecf2e2e"
-    },
-    {
-      "path": "mods/letsdo-API-forge-1.2.15-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/letsdo-API-forge-1.2.15-forge.jar",
-      "size": 1440591,
-      "sha1": "a261043a45097d861a13a63ebdbb0ca350e06a63"
-    },
-    {
-      "path": "mods/letsdo-bakery-forge-1.1.15.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/letsdo-bakery-forge-1.1.15.jar",
-      "size": 1539376,
-      "sha1": "c5cd44088089fca03f3291b851dcb0d00018fecb"
-    },
-    {
-      "path": "mods/letsdo-brewery-forge-1.1.9.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/letsdo-brewery-forge-1.1.9.jar",
-      "size": 2228646,
-      "sha1": "50e5181e734dcfc599aa0eaac376ff4e312f63c2"
-    },
-    {
-      "path": "mods/letsdo-meadow-forge-1.3.25.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/letsdo-meadow-forge-1.3.25.jar",
-      "size": 2676511,
-      "sha1": "da7d934ff35f03279bee6597362f30d2aea7462f"
-    },
-    {
-      "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/MaFgLib-0.1.14-mc1.20.1.jar",
-      "size": 521709,
-      "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244"
-    },
-    {
-      "path": "mods/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
-      "size": 708634,
-      "sha1": "d24bc6e1ba7f04e058db019ae5ca3d10edd9510a"
-    },
-    {
-      "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
-      "size": 1320692,
-      "sha1": "214da89b2153d496343bde8626283975e358edbd"
-    },
-    {
-      "path": "mods/meds_and_herbs-1.20.1-2.0.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/meds_and_herbs-1.20.1-2.0.3.jar",
-      "size": 3881655,
-      "sha1": "9fcfc73470c7c45387f768fb3e7fa16dc8a6bb6f"
-    },
-    {
-      "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "size": 37178,
-      "sha1": "e0942d396a70c09038e6c2e5e1da6505178249b8"
-    },
-    {
-      "path": "mods/mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
-      "size": 223397,
-      "sha1": "5767ecee24e34efb138403a45de1589e38ddc624"
-    },
-    {
-      "path": "mods/monolib-forge-1.20.1-4.0.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/monolib-forge-1.20.1-4.0.2.jar",
-      "size": 173874,
-      "sha1": "54b342e2fa8ec915a78016b9aecffd3d95d5216a"
-    },
-    {
-      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-      "size": 76237,
-      "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c"
-    },
-    {
-      "path": "mods/music_disc_maker-3.0.2+forge-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/music_disc_maker-3.0.2%2Bforge-1.20.1.jar",
-      "size": 34651712,
-      "sha1": "9e8d7094d63ecb6ab0421237213d798cd85749df"
-    },
-    {
-      "path": "mods/musketmod-1.20.1-forge-1.5.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/musketmod-1.20.1-forge-1.5.4.jar",
-      "size": 448661,
-      "sha1": "44ed6aa820e86e9802ad917d4eddda5877982e5a"
-    },
-    {
-      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/oculus-mc1.20.1-1.8.0.jar",
-      "size": 2851119,
-      "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
-    },
-    {
-      "path": "mods/oresandmetals-2.0.3-forge+1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/oresandmetals-2.0.3-forge%2B1.20.1.jar",
-      "size": 498140,
-      "sha1": "e13e81c0888b9a72cc58710879232c469d7bda46"
-    },
-    {
-      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
-      "size": 181437,
-      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a"
-    },
-    {
-      "path": "mods/Quick Skin - Forge - 1.20.1-2.6.2.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Quick.Skin.-.Forge.-.1.20.1-2.6.2.4.jar",
-      "size": 3793684,
-      "sha1": "ace85ce63a791ae84d323d469d0b76003ab32718"
-    },
-    {
-      "path": "mods/ranksandtitles-1.2.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/ranksandtitles-1.2.0.jar",
-      "size": 68848,
-      "sha1": "3a9320d0a36029dc1113792d88de9edd6f7a622c"
-    },
-    {
-      "path": "mods/Recruits Siege Compatibility-2.1.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Recruits.Siege.Compatibility-2.1.0.jar",
-      "size": 77665,
-      "sha1": "562c502cac57f4e6c437a99c7c6888e364446405"
-    },
-    {
-      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/resourcefullib-forge-1.20.1-2.1.29.jar",
-      "size": 432753,
-      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa"
-    },
-    {
-      "path": "mods/rpa-1.6.1-forge-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/rpa-1.6.1-forge-1.20.1.jar",
-      "size": 4574333,
-      "sha1": "3b8e222a2db8666f039b6b50ec4df11d212c52de"
-    },
-    {
-      "path": "mods/scrollwright-1.20.1-0.2.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/scrollwright-1.20.1-0.2.1.jar",
-      "size": 175741,
-      "sha1": "8a866341b6f6b6b6b37776dff2ae66a4155b8ac3"
-    },
-    {
-      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Searchables-forge-1.20.1-1.0.3.jar",
-      "size": 77732,
-      "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee"
-    },
-    {
-      "path": "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
-      "size": 160885,
-      "sha1": "e553c2a50dc08d7b8b2aee6da1db0dc156fe961a"
-    },
-    {
-      "path": "mods/serializer_debug-1.0.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/serializer_debug-1.0.1.jar",
-      "size": 400461,
-      "sha1": "2eb23fc7753d4c6e1621617501eea366fd1a0bed"
-    },
-    {
-      "path": "mods/siege-machines-1.20.1-forge-1.39.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/siege-machines-1.20.1-forge-1.39.jar",
-      "size": 1973951,
-      "sha1": "0b18809ea67014f527984fd07ca01c444beab03c"
-    },
-    {
-      "path": "mods/SiegeSystemFix-1.0.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/SiegeSystemFix-1.0.0.jar",
-      "size": 19421,
-      "sha1": "27252f53af6822f466227bb7d54043583631b8e3"
-    },
-    {
-      "path": "mods/siegeweapons-1.20.1-0.2.5.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/siegeweapons-1.20.1-0.2.5.jar",
-      "size": 1040867,
-      "sha1": "f4ae32159b78d6d5e9f1c11588107678cd1151bd"
-    },
-    {
-      "path": "mods/siegeworks-0.7.0-fix.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/siegeworks-0.7.0-fix.2.jar",
-      "size": 2098580,
-      "sha1": "9d8eb2be1a3e7de1647087af0e98edd676de1e0f"
-    },
-    {
-      "path": "mods/sit-1.20.1-1.3.5.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/sit-1.20.1-1.3.5.jar",
-      "size": 14510,
-      "sha1": "228fa17d1bbacbc3e49c20e6d9b91050011f6ee2"
-    },
-    {
-      "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
-      "size": 2168901,
-      "sha1": "473b49e775f4c9dd746929f20c33f8132b86f235"
-    },
-    {
-      "path": "mods/smallships-forge-1.20.1-2.0.0-b1.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/smallships-forge-1.20.1-2.0.0-b1.4.jar",
-      "size": 1816687,
-      "sha1": "9998ddc8a278e0b87ab642d289ae2a1e3dbebef6"
-    },
-    {
-      "path": "mods/smallshipsheraldry-0.3.0+mc.1.20.1-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/smallshipsheraldry-0.3.0%2Bmc.1.20.1-forge.jar",
-      "size": 334378,
-      "sha1": "e29958871c4c4935005cf5d46323127f4206ea68"
-    },
-    {
-      "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
-      "size": 511601,
-      "sha1": "d27524e85bed0f0af83c03be46f9ca3eb02a1be9"
-    },
-    {
-      "path": "mods/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
-      "size": 443978,
-      "sha1": "7529fbf938787ed13a251cbf40936f8c29ec4b6c"
-    },
-    {
-      "path": "mods/sophisticatedbackpacks-1.20.1-3.24.62.2017.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/sophisticatedbackpacks-1.20.1-3.24.62.2017.jar",
-      "size": 1130880,
-      "sha1": "fe4b90ab03b61ac0901125ce36a65cd188ea9c15"
-    },
-    {
-      "path": "mods/sophisticatedcore-1.20.1-1.3.73.2192.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/sophisticatedcore-1.20.1-1.3.73.2192.jar",
-      "size": 1622705,
-      "sha1": "ec4403509162632bbad7f6c7be382a3fa6381a30"
-    },
-    {
-      "path": "mods/terrarialike_respawns-1.0.2-forge-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/terrarialike_respawns-1.0.2-forge-1.20.1.jar",
-      "size": 28411,
-      "sha1": "fe2839c588b08a12466695b4acfa94744a851cf4"
-    },
-    {
-      "path": "mods/tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
-      "size": 715179,
-      "sha1": "b7df8fec6b076b9b1755754f03fde08349d221d1"
-    },
-    {
-      "path": "mods/twoplayersonehorse-forge-1.20.1-1.0.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/twoplayersonehorse-forge-1.20.1-1.0.3.jar",
-      "size": 24342,
-      "sha1": "95c9c0e3f5e38b756fd7e4d77a9f029d920602ef"
-    },
-    {
-      "path": "mods/voicechat-forge-1.20.1-2.6.21.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/voicechat-forge-1.20.1-2.6.21.jar",
-      "size": 4918879,
-      "sha1": "77ae96b41c9328213659991c113a6e13c95724ba"
-    },
-    {
-      "path": "mods/workers-1.20.1-2.0.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/workers-1.20.1-2.0.3.jar",
-      "size": 1316715,
-      "sha1": "1f68527132995485145433b07cd459fb4b602d06"
-    },
-    {
-      "path": "mods/xaeroworldmap-forge-1.20.1-1.44.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/xaeroworldmap-forge-1.20.1-1.44.2.jar",
-      "size": 1421224,
-      "sha1": "d7cd24554d9c361b2d8d3efac2cb1408f118917d"
-    },
-    {
-      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
-      "size": 1105891,
-      "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4"
-    },
-    {
-      "path": "mods/zmedievalmusic-1.20.1-2.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/zmedievalmusic-1.20.1-2.2.jar",
-      "size": 304415885,
-      "sha1": "8352744a85f8c6f95e2d9cddb7fed09896c785cb"
-    },
-    {
       "path": "mods/Aeterna-1.1.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Aeterna-1.1.1.jar",
       "size": 1465817,
-      "sha1": "6b778aa3117aac17ea1baab5213a61848545963c"
-    },
-    {
-      "path": "mods/AeternaCorbeaux-Client-1.0.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/AeternaCorbeaux-Client-1.0.0.jar",
-      "size": 22575,
-      "sha1": "439d38b55aa7a75c1bde1d87cb0a32289bf1bf63"
-    },
-    {
-      "path": "mods/AeternaOfficiel-forge-1.4.6+1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/AeternaOfficiel-forge-1.4.6%2B1.20.1.jar",
-      "size": 304769,
-      "sha1": "06d5dad3c1c96bdb8e3498d1330ac59c01eb744e"
-    },
-    {
-      "path": "mods/alcohol_mod_okaypy-1.0.4-forge-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/alcohol_mod_okaypy-1.0.4-forge-1.20.1.jar",
-      "size": 1086792,
-      "sha1": "409ce55f19093568dbb9a773589bc43bfd73c0bd"
-    },
-    {
-      "path": "mods/alexsmobs-1.22.9.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/alexsmobs-1.22.9.jar",
-      "size": 26350793,
-      "sha1": "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f"
-    },
-    {
-      "path": "mods/AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar",
-      "size": 53429226,
-      "sha1": "87ea0cd8ec56763185ee0db09eec7c676969e4da"
-    },
-    {
-      "path": "mods/animal_armor_trims-forge-1.20.1-2.3.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/animal_armor_trims-forge-1.20.1-2.3.1.jar",
-      "size": 272315,
-      "sha1": "5a1b386d7a90c80e268061acc0121bbc05cdbaf7"
-    },
-    {
-      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/appleskin-forge-mc1.20.1-2.5.1.jar",
-      "size": 47428,
-      "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
-    },
-    {
-      "path": "mods/architectury-9.2.14-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/architectury-9.2.14-forge.jar",
-      "size": 580602,
-      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
-    },
-    {
-      "path": "mods/ArmorHudDurabilityBars-5.0.1 Forge-MC1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/ArmorHudDurabilityBars-5.0.1.Forge-MC1.20.1.jar",
-      "size": 79532,
-      "sha1": "8280a7dd70e92cdc2c3243083aa5147e1d2ab80f"
-    },
-    {
-      "path": "mods/astikorcartsredux-1.2.3.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/astikorcartsredux-1.2.3.jar",
-      "size": 530068,
-      "sha1": "62c693ee857ff6bd39e7582d02b57874ec0aa8ac"
-    },
-    {
-      "path": "mods/athena-forge-1.20.1-3.1.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/athena-forge-1.20.1-3.1.2.jar",
-      "size": 91808,
-      "sha1": "2acee24454af859988a691f0506271a465f68f7b"
-    },
-    {
-      "path": "mods/bakeries-1.20.1-forge-1.3.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/bakeries-1.20.1-forge-1.3.2.jar",
-      "size": 2793567,
-      "sha1": "f6766022dc474d379dee9975d25f34feefb8d9b8"
-    },
-    {
-      "path": "mods/betsyross-2.1.2+mc.1.20.1-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/betsyross-2.1.2%2Bmc.1.20.1-forge.jar",
-      "size": 355085,
-      "sha1": "fac4bd2acb03ce795a62fa46db0d7aabf9232670"
-    },
-    {
-      "path": "mods/bettercombat-forge-1.8.6+1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/bettercombat-forge-1.8.6%2B1.20.1.jar",
-      "size": 1050118,
-      "sha1": "70c20cd81a4051b2ad4289ff6522e80b397d7b3d"
-    },
-    {
-      "path": "mods/bettermobcombat-recruitsfix-1.20.1-1.3.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/bettermobcombat-recruitsfix-1.20.1-1.3.1.jar",
-      "size": 146704,
-      "sha1": "bfddda8c3efc11803a33220fdc99003d3d2ae268"
-    },
-    {
-      "path": "mods/biomemusic-1.20.1-4.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/biomemusic-1.20.1-4.1.jar",
-      "size": 47528,
-      "sha1": "f802fa65812616761afd6a292c2b431955caec9d"
-    },
-    {
-      "path": "mods/BOMD-Forge-1.20.1-1.1.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/BOMD-Forge-1.20.1-1.1.2.jar",
-      "size": 1753623,
-      "sha1": "2caa8739ed9702c5ad87b6c5436432f8be755217"
-    },
-    {
-      "path": "mods/burnt_basic-1.10.5-forge-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/burnt_basic-1.10.5-forge-1.20.1.jar",
-      "size": 21557307,
-      "sha1": "da3d7b9501c6171c751cdd0cf48f9a8ce7b9e718"
-    },
-    {
-      "path": "mods/caravans-forge-1.20.1-3.0.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/caravans-forge-1.20.1-3.0.0.jar",
-      "size": 213338,
-      "sha1": "7ab26bafa46b36e92b7cd28c7a7de2abdad2d39c"
-    },
-    {
-      "path": "mods/catfighting-forge-1.20.1-1.2.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/catfighting-forge-1.20.1-1.2.0.jar",
-      "size": 291656,
-      "sha1": "6356e8ebf911bb6938ef38215d5b32c4e5f3b08c"
-    },
-    {
-      "path": "mods/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
-      "size": 241148,
-      "sha1": "83cccb66e679d72345a5194e4ca520f647bc97e6"
-    },
-    {
-      "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/chipped-forge-1.20.1-3.0.7.jar",
-      "size": 15060263,
-      "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499"
-    },
-    {
-      "path": "mods/citadel-2.6.3-1.20.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/citadel-2.6.3-1.20.1.jar",
-      "size": 3185275,
-      "sha1": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316"
-    },
-    {
-      "path": "mods/classicandsimplestatusbars-Forge-1.1.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/classicandsimplestatusbars-Forge-1.1.jar",
-      "size": 280704,
-      "sha1": "35526a140cdd996149f1f69eae1fadb02e1fba96"
-    },
-    {
-      "path": "mods/cloth-config-11.1.136-forge.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/cloth-config-11.1.136-forge.jar",
-      "size": 1181413,
-      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
-    },
-    {
-      "path": "mods/ColdSweat-2.4.3.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/ColdSweat-2.4.3.2.jar",
-      "size": 2726263,
-      "sha1": "7b791285fa8d0a324cfbe41602347e5ecabe3b15"
-    },
-    {
-      "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Controlling-forge-1.20.1-12.0.2.jar",
-      "size": 115280,
-      "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd"
-    },
-    {
-      "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/corpse-forge-1.20.1-1.0.23.jar",
-      "size": 245644,
-      "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd"
+      "sha1": "6b778aa3117aac17ea1baab5213a61848545963c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-6b778aa3117aac17ea1baab5213a61848545963c.jar"
     },
     {
       "path": "mods/aeterna_calendar-forge-1.20.1-1.0.0.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/aeterna_calendar-forge-1.20.1-1.0.0.jar",
       "size": 125739,
-      "sha1": "663204e86656748196a7abc205fd2e088ee156f6"
+      "sha1": "663204e86656748196a7abc205fd2e088ee156f6",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-663204e86656748196a7abc205fd2e088ee156f6.jar"
     },
     {
-      "path": "mods/Aeterna-quests-medieval.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Aeterna-quests-medieval.jar",
-      "size": 1177353
+      "path": "mods/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+      "size": 53433581,
+      "sha1": "1df48ac0981bac8c9abf7252262660a5212ea2e5",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-1df48ac0981bac8c9abf7252262660a5212ea2e5.jar"
     },
     {
-      "path": "mods/MinecoloniesVanillaFoodCompat-1.0.1.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/1392087/files/7262760/download",
-      "size": 15898,
-      "sha1": "d8d7b3e59d24cd1e8eb27f996d666eb92a2fcb1f"
+      "path": "mods/animal_feeding_trough-1.1.0+1.20.1-forge.jar",
+      "size": 230858,
+      "sha1": "a7852e319008f0712934e065f185e7f1d7227d4c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-a7852e319008f0712934e065f185e7f1d7227d4c.jar"
     },
     {
-      "path": "mods/minecolonies_th_advancements-1.0.1-forge-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/test/manifestes-v1/mods/minecolonies_th_advancements-1.0.1-forge-1.20.1.jar",
-      "size": 6861,
-      "sha1": "7159d5d1c2a34d4b3999fd756248c3ca5306e923"
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-a52918a500ff421180a1cbd1a0cabee712134ec4.jar"
     },
     {
-      "path": "mods/minecolonies-1.20.1-1.1.1301.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/245506/files/9058213/download",
-      "size": 78186865,
-      "sha1": "33c10d6a9a6cb5d1f515a366e2286366eb68069d"
+      "path": "mods/astikorcartsredux-1.2.5.jar",
+      "size": 530548,
+      "sha1": "77a95e6f367d286d903ea2bc2aa7145f2ec7108f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-77a95e6f367d286d903ea2bc2aa7145f2ec7108f.jar"
+    },
+    {
+      "path": "mods/athena-forge-1.20.1-3.1.2.jar",
+      "size": 91808,
+      "sha1": "2acee24454af859988a691f0506271a465f68f7b",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-2acee24454af859988a691f0506271a465f68f7b.jar"
+    },
+    {
+      "path": "mods/Backpacked-3.0.9-Arclight-test.jar",
+      "size": 1124084,
+      "sha1": "54ad5fbba856fb7f55c483d19dd8ca591f05e1a9",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-54ad5fbba856fb7f55c483d19dd8ca591f05e1a9.jar"
+    },
+    {
+      "path": "mods/bettercombat-forge-1.8.6+1.20.1.jar",
+      "size": 1050118,
+      "sha1": "70c20cd81a4051b2ad4289ff6522e80b397d7b3d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-70c20cd81a4051b2ad4289ff6522e80b397d7b3d.jar"
+    },
+    {
+      "path": "mods/bettermobcombat-recruitsfix-1.20.1-1.3.1.jar",
+      "size": 146704,
+      "sha1": "bfddda8c3efc11803a33220fdc99003d3d2ae268",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-bfddda8c3efc11803a33220fdc99003d3d2ae268.jar"
     },
     {
       "path": "mods/blockui-1.20.1-1.0.193.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/522992/files/7541343/download",
       "size": 391010,
-      "sha1": "ed432bb0f706358481157553aa4dd5037c780819"
+      "sha1": "ed432bb0f706358481157553aa4dd5037c780819",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-ed432bb0f706358481157553aa4dd5037c780819.jar"
+    },
+    {
+      "path": "mods/bodyhygiene-1.20.1-0.641.jar",
+      "size": 418620,
+      "sha1": "01775619e0517d725f9ca9c15ecf6dc5b162d53d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-01775619e0517d725f9ca9c15ecf6dc5b162d53d.jar"
+    },
+    {
+      "path": "mods/Bountiful-6.0.4+1.20.1-forge.jar",
+      "size": 502662,
+      "sha1": "3627112f17aeef9018d98883a2469e7f90afc3c4",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-3627112f17aeef9018d98883a2469e7f90afc3c4.jar"
+    },
+    {
+      "path": "mods/butchery-5.3.1-forge-1.20.1.jar",
+      "size": 18734666,
+      "sha1": "6d13f93b8ca637c8c7c1132b95836f4fedea6b4f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-6d13f93b8ca637c8c7c1132b95836f4fedea6b4f.jar"
+    },
+    {
+      "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
+      "size": 15060263,
+      "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-25ee2a0846059d8f21d28b94b7e0229b60cb5499.jar"
+    },
+    {
+      "path": "mods/Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
+      "size": 1314545,
+      "sha1": "9fb8423c3963ddd3449c480daae7d81e72632762",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-9fb8423c3963ddd3449c480daae7d81e72632762.jar"
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "size": 1181413,
+      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-c65d07748acc57ceb45d53b3964368b84f34d54f.jar"
+    },
+    {
+      "path": "mods/Clumps-forge-1.20.1-12.0.0.3.jar",
+      "size": 20299,
+      "sha1": "475f8cfb0bc678d0c5275190daa80fc272399fc5",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-475f8cfb0bc678d0c5275190daa80fc272399fc5.jar"
+    },
+    {
+      "path": "mods/collective-1.20.1-9.5.jar",
+      "size": 1240500,
+      "sha1": "39965820dfe355a46e0d0ef9fd59a1c6f7209c88",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-39965820dfe355a46e0d0ef9fd59a1c6f7209c88.jar"
+    },
+    {
+      "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+      "size": 245644,
+      "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-843b16ca88bc5c390bb22a2a84437e6bffdd43dd.jar"
+    },
+    {
+      "path": "mods/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+      "size": 1144128,
+      "sha1": "aef9a8ebdf0be50b6bd8da8ab4153f5085f71a80",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-aef9a8ebdf0be50b6bd8da8ab4153f5085f71a80.jar"
+    },
+    {
+      "path": "mods/CustomdePersoAeterna.jar",
+      "size": 47437718,
+      "sha1": "6e0a9e1cf8dbe2faa663291573a576c84050917d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-6e0a9e1cf8dbe2faa663291573a576c84050917d.jar"
+    },
+    {
+      "path": "mods/decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "size": 573928,
+      "sha1": "10263d3e99807662ff065edce0e470fe62e84b30",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-10263d3e99807662ff065edce0e470fe62e84b30.jar"
+    },
+    {
+      "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.29.jar",
+      "size": 2220670,
+      "sha1": "9a535e00706d7649a5cce8a60bd30546daaf8cf1",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-9a535e00706d7649a5cce8a60bd30546daaf8cf1.jar"
     },
     {
       "path": "mods/domum_ornamentum-1.20.1-1.0.296-universal.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/527361/files/7585567/download",
       "size": 1141555,
-      "sha1": "f0052adb170e5f73f0f5b625c411bc5b99183c00"
+      "sha1": "f0052adb170e5f73f0f5b625c411bc5b99183c00",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-f0052adb170e5f73f0f5b625c411bc5b99183c00.jar"
     },
     {
-      "path": "mods/structurize-1.20.1-1.0.818.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/298744/files/8610456/download",
-      "size": 1129459,
-      "sha1": "432c949c9023aedc84f8c40b8b629e2357e506de"
+      "path": "mods/doubledoors-1.20.1-7.5.jar",
+      "size": 51871,
+      "sha1": "22f8460831cc245abdd3ae32004c266f14410e64",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-22f8460831cc245abdd3ae32004c266f14410e64.jar"
     },
     {
-      "path": "mods/recruits-1.20.1-1.15.2.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/523860/files/8339846/download",
-      "size": 2811101,
-      "sha1": "8d2ed3f0ab18c67a1d9394526bcae47b3ec162ab"
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "size": 1320675,
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-bb2fa8f3e493af16af9160d049f96c614a1faf2f.jar"
+    },
+    {
+      "path": "mods/Emote.jar",
+      "size": 680255,
+      "sha1": "fcff067375cfe917cbf235218f49ceb58e598a5c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-fcff067375cfe917cbf235218f49ceb58e598a5c.jar"
+    },
+    {
+      "path": "mods/epic-knights-1.20.1-forge-10.11.jar",
+      "size": 2913733,
+      "sha1": "b76f56523dcde7ae30f4a3c299b1d104348b92eb",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-b76f56523dcde7ae30f4a3c299b1d104348b92eb.jar"
+    },
+    {
+      "path": "mods/epic-knights-addon-1.20.x-forge-2.6.jar",
+      "size": 2012821,
+      "sha1": "c5d284743d3d59a7ca4cdfdf42e4a01afb10e146",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-c5d284743d3d59a7ca4cdfdf42e4a01afb10e146.jar"
+    },
+    {
+      "path": "mods/epic-knights-antique-legacy-1.20.x-forge-1.13.jar",
+      "size": 5434731,
+      "sha1": "de812ad140b67bbace4ef7be33e035c7e1beca89",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-de812ad140b67bbace4ef7be33e035c7e1beca89.jar"
+    },
+    {
+      "path": "mods/epic-knights-slavic-armory-1.20.x-forge-2.1.jar",
+      "size": 1007892,
+      "sha1": "e54539d7eee96e5441db89ac580bcb4fc3ae534a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-e54539d7eee96e5441db89ac580bcb4fc3ae534a.jar"
+    },
+    {
+      "path": "mods/epichunt-forge-1.4.2.jar",
+      "size": 4345866,
+      "sha1": "d0e22581436d096f4d59e2b3822dcf7e4ca15ccf",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d0e22581436d096f4d59e2b3822dcf7e4ca15ccf.jar"
+    },
+    {
+      "path": "mods/fallingleaves-1.20.1-2.1.2.jar",
+      "size": 124212,
+      "sha1": "b890536f44a5c0a49f2b1f4af91c17d948b4ef4d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-b890536f44a5c0a49f2b1f4af91c17d948b4ef4d.jar"
+    },
+    {
+      "path": "mods/fantasy_armor-forge-1.2.4-1.20.1.jar",
+      "size": 544856,
+      "sha1": "546cf8e9e7d047792c01f66e8c50d1e475fd1aad",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-546cf8e9e7d047792c01f66e8c50d1e475fd1aad.jar"
+    },
+    {
+      "path": "mods/fantasy_weapons-forge-0.4-1.20.1.jar",
+      "size": 592319,
+      "sha1": "a2baf193c557e742cd00d314b9061e2848b7f24a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-a2baf193c557e742cd00d314b9061e2848b7f24a.jar"
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "size": 3311051,
+      "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-26f615fd35f652021f5b0f1cba68afa7d578fe15.jar"
     },
     {
       "path": "mods/ferritecore-6.0.1-forge.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/429235/files/4810975/download",
       "size": 123034,
-      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-417fb6ce8f52abf40bd9d0390371790f9576f8ba.jar"
     },
     {
-      "path": "mods/modernfix-forge-5.27.89+mc1.20.1.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/790626/files/9251675/download",
-      "size": 1010226,
-      "sha1": "df959e26d3ba4eba37de87155a67ac705dcfdae4"
+      "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+      "size": 383868,
+      "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-27347879f8760a7bc0b4bd71977abc50e498811c.jar"
     },
     {
-      "path": "mods/AeternaHUD-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/test/manifestes-v1/mods/AeternaHUD-1.0.1.jar",
-      "size": 916819,
-      "sha1": "01d874968b7a92874f28f04064a5876c025785fa"
+      "path": "mods/gaboulibs-forge-1.9.jar",
+      "size": 30217,
+      "sha1": "30d5fd6f00c923571c29a02f830d465fddfdb4bf",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-30d5fd6f00c923571c29a02f830d465fddfdb4bf.jar"
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+      "size": 1038209,
+      "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-81982cc287f80ffabb2fd36d22cc95e4255c739d.jar"
+    },
+    {
+      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "size": 87550,
+      "sha1": "1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7.jar"
+    },
+    {
+      "path": "mods/guardvillagers-1.20.1-1.6.20.jar",
+      "size": 204837,
+      "sha1": "ffaa2106e6c85bf1d47709c8b443992305f51bfd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-ffaa2106e6c85bf1d47709c8b443992305f51bfd.jar"
+    },
+    {
+      "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+      "size": 7111059,
+      "sha1": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-f1b9a009529134c736c59d6d192d53a4a25e5e5f.jar"
+    },
+    {
+      "path": "mods/handson_delight-forge-1.20.1-1.9.2.jar",
+      "size": 1759997,
+      "sha1": "a9097bda6e5a982186d634622043f24b4feee75d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-a9097bda6e5a982186d634622043f24b4feee75d.jar"
+    },
+    {
+      "path": "mods/horsearmorstand-forge-1.20.1-1.1.0.jar",
+      "size": 64479,
+      "sha1": "5ca8fd0dc33d8835595bfd3a99c040b17db62448",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-5ca8fd0dc33d8835595bfd3a99c040b17db62448.jar"
+    },
+    {
+      "path": "mods/HUDAeterna.jar",
+      "size": 916083,
+      "sha1": "e576dd7b0372d96e89a8b5abc1a928e289e56bee",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-e576dd7b0372d96e89a8b5abc1a928e289e56bee.jar"
+    },
+    {
+      "path": "mods/identitemedievale-1.2.0.jar",
+      "size": 136841,
+      "sha1": "22a1e883a154534bf5e5f8dc650c2c9e13177c2f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-22a1e883a154534bf5e5f8dc650c2c9e13177c2f.jar"
+    },
+    {
+      "path": "mods/IntroAeterna.jar",
+      "size": 45512,
+      "sha1": "ee69143b2cbc8846249793784d5af576319e457c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-ee69143b2cbc8846249793784d5af576319e457c.jar"
+    },
+    {
+      "path": "mods/Kambrik-6.1.1+1.20.1-forge.jar",
+      "size": 325546,
+      "sha1": "48cdc22a0f6698c9059f437538e5546f74900541",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-48cdc22a0f6698c9059f437538e5546f74900541.jar"
+    },
+    {
+      "path": "mods/kotlinforforge-4.13.0-all.jar",
+      "size": 8131545,
+      "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-f751c96d858698ddf944cdf45badd0065ddf7e8d.jar"
+    },
+    {
+      "path": "mods/letsdo-meadow-forge-1.3.25.jar",
+      "size": 2676511,
+      "sha1": "da7d934ff35f03279bee6597362f30d2aea7462f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-da7d934ff35f03279bee6597362f30d2aea7462f.jar"
+    },
+    {
+      "path": "mods/letsdo-vinery-forge-1.4.41.jar",
+      "size": 2041283,
+      "sha1": "68ed3fa9524bef601064f49f60a30423db2f8fdc",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-68ed3fa9524bef601064f49f60a30423db2f8fdc.jar"
     },
     {
       "path": "mods/LootboxForge_Custom_v1.1_Aeterna.jar",
-      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/test/manifestes-v1/mods/LootboxForge_Custom_v1.1_Aeterna.jar",
       "size": 87850,
-      "sha1": "0fbc7afc7ff35e0165cd4b0b78ccac71436326a9"
+      "sha1": "0fbc7afc7ff35e0165cd4b0b78ccac71436326a9",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-0fbc7afc7ff35e0165cd4b0b78ccac71436326a9.jar"
     },
     {
-      "path": "mods/Prism-1.20.1-forge-1.0.5.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/Prism-1.20.1-forge-1.0.5.jar",
-      "size": 52205,
-      "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3"
+      "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
+      "size": 693579,
+      "sha1": "24f30313977ec61520a2adab321188b51c208d16",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-24f30313977ec61520a2adab321188b51c208d16.jar"
     },
     {
-      "path": "mods/prismprotect-forge-1.3.2-mc1.20.1-1.20.4.jar",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/prismprotect-forge-1.3.2-mc1.20.1-1.20.4.jar",
-      "size": 13423788,
-      "sha1": "6007d0da3f86633859135179029b70dc82108be0"
+      "path": "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
+      "size": 1246753,
+      "sha1": "fe6a9eb2fbc78300a6286fd25854c9f087e689a6",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-fe6a9eb2fbc78300a6286fd25854c9f087e689a6.jar"
+    },
+    {
+      "path": "mods/mcw-lights-1.1.5-mc1.20.1forge.jar",
+      "size": 547779,
+      "sha1": "76dde38745ad436f2784f71939dc0941d7d51c6e",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-76dde38745ad436f2784f71939dc0941d7d51c6e.jar"
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "size": 708634,
+      "sha1": "d24bc6e1ba7f04e058db019ae5ca3d10edd9510a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d24bc6e1ba7f04e058db019ae5ca3d10edd9510a.jar"
+    },
+    {
+      "path": "mods/mcw-mcwpaths-1.1.1-mc1.20.1forge.jar",
+      "size": 812573,
+      "sha1": "821e5f406afa53a5c1d3346a20efb0ec7be97997",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-821e5f406afa53a5c1d3346a20efb0ec7be97997.jar"
+    },
+    {
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+      "size": 1320692,
+      "sha1": "214da89b2153d496343bde8626283975e358edbd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-214da89b2153d496343bde8626283975e358edbd.jar"
+    },
+    {
+      "path": "mods/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+      "size": 1864023,
+      "sha1": "2b02beb2bd177aa695dc6fc030fc3bb230ca96b1",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-2b02beb2bd177aa695dc6fc030fc3bb230ca96b1.jar"
+    },
+    {
+      "path": "mods/minecolonies-1.20.1-1.1.1301.jar",
+      "size": 78186865,
+      "sha1": "33c10d6a9a6cb5d1f515a366e2286366eb68069d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-33c10d6a9a6cb5d1f515a366e2286366eb68069d.jar"
+    },
+    {
+      "path": "mods/minecolonies_th_advancements-1.0.1-forge-1.20.1.jar",
+      "size": 6861,
+      "sha1": "7159d5d1c2a34d4b3999fd756248c3ca5306e923",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-7159d5d1c2a34d4b3999fd756248c3ca5306e923.jar"
+    },
+    {
+      "path": "mods/MinecoloniesVanillaFoodCompat-1.0.1.jar",
+      "size": 15898,
+      "sha1": "d8d7b3e59d24cd1e8eb27f996d666eb92a2fcb1f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d8d7b3e59d24cd1e8eb27f996d666eb92a2fcb1f.jar"
+    },
+    {
+      "path": "mods/mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
+      "size": 223397,
+      "sha1": "5767ecee24e34efb138403a45de1589e38ddc624",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-5767ecee24e34efb138403a45de1589e38ddc624.jar"
+    },
+    {
+      "path": "mods/modernfix-forge-5.28.9-mc1.20.1.jar",
+      "size": 1045690,
+      "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-3bc9424f39067142bea6852c33cd6e88d8e9adf9.jar"
+    },
+    {
+      "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+      "size": 1423451,
+      "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-12405de298c0d6c8ba53effdc5c8f28edee3aadc.jar"
+    },
+    {
+      "path": "mods/morevillagers-forge-1.20.1-5.0.0.jar",
+      "size": 233335,
+      "sha1": "a6a22e3c7e6ca4a389ce72f82c90144f0a485cf5",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-a6a22e3c7e6ca4a389ce72f82c90144f0a485cf5.jar"
+    },
+    {
+      "path": "mods/music_disc_maker-3.0.2+forge-1.20.1.jar",
+      "size": 34651712,
+      "sha1": "9e8d7094d63ecb6ab0421237213d798cd85749df",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-9e8d7094d63ecb6ab0421237213d798cd85749df.jar"
+    },
+    {
+      "path": "mods/musketmod-1.20.1-forge-1.5.4.jar",
+      "size": 448661,
+      "sha1": "44ed6aa820e86e9802ad917d4eddda5877982e5a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-44ed6aa820e86e9802ad917d4eddda5877982e5a.jar"
+    },
+    {
+      "path": "mods/naturalist-2.0.9-forge-1.20.1.jar",
+      "size": 11420588,
+      "sha1": "b3e27b2766ec4fec8aae6ded46566e9a518681dd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-b3e27b2766ec4fec8aae6ded46566e9a518681dd.jar"
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "size": 2851119,
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-984f774e71790deaec674c7587bd24e0711871b2.jar"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "size": 181437,
+      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-16808f94a41d45d8e986b4e4ea6b02ba57fa058a.jar"
+    },
+    {
+      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "size": 1790007,
+      "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d2e79bc84f0f2e75e3212ab236af08528117b213.jar"
+    },
+    {
+      "path": "mods/PêcheAeterna-3.0-server-test.jar",
+      "size": 857267,
+      "sha1": "4016205f41f976e12c7383c71a4018fa643400a4",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-4016205f41f976e12c7383c71a4018fa643400a4.jar"
+    },
+    {
+      "path": "mods/ranksandtitles-1.2.0.jar",
+      "size": 68848,
+      "sha1": "3a9320d0a36029dc1113792d88de9edd6f7a622c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-3a9320d0a36029dc1113792d88de9edd6f7a622c.jar"
+    },
+    {
+      "path": "mods/recraftquests-forge-1.20.1-1.1.7.jar",
+      "size": 636988,
+      "sha1": "56bc2a0df696e896e6de798677e02ef5bda3de64",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-56bc2a0df696e896e6de798677e02ef5bda3de64.jar"
+    },
+    {
+      "path": "mods/Recruits Siege Compatibility-2.1.0.jar",
+      "size": 77665,
+      "sha1": "562c502cac57f4e6c437a99c7c6888e364446405",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-562c502cac57f4e6c437a99c7c6888e364446405.jar"
+    },
+    {
+      "path": "mods/recruits-1.20.1-1.15.2.jar",
+      "size": 2811101,
+      "sha1": "8d2ed3f0ab18c67a1d9394526bcae47b3ec162ab",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-8d2ed3f0ab18c67a1d9394526bcae47b3ec162ab.jar"
+    },
+    {
+      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "size": 432753,
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-6fc590a7c56a720fec57e290cbb0a106efbb3ffa.jar"
+    },
+    {
+      "path": "mods/SangAeterna.jar",
+      "size": 1382695,
+      "sha1": "2686343d57787797fe6acb87f31ad3c77be30970",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-2686343d57787797fe6acb87f31ad3c77be30970.jar"
+    },
+    {
+      "path": "mods/scrollwright-1.20.1-0.2.1.jar",
+      "size": 175741,
+      "sha1": "8a866341b6f6b6b6b37776dff2ae66a4155b8ac3",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-8a866341b6f6b6b6b37776dff2ae66a4155b8ac3.jar"
+    },
+    {
+      "path": "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "size": 160885,
+      "sha1": "e553c2a50dc08d7b8b2aee6da1db0dc156fe961a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-e553c2a50dc08d7b8b2aee6da1db0dc156fe961a.jar"
+    },
+    {
+      "path": "mods/serializer_debug-1.0.1.jar",
+      "size": 400461,
+      "sha1": "2eb23fc7753d4c6e1621617501eea366fd1a0bed",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-2eb23fc7753d4c6e1621617501eea366fd1a0bed.jar"
+    },
+    {
+      "path": "mods/siege-machines-1.20.1-forge-1.39.jar",
+      "size": 1973951,
+      "sha1": "0b18809ea67014f527984fd07ca01c444beab03c",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-0b18809ea67014f527984fd07ca01c444beab03c.jar"
+    },
+    {
+      "path": "mods/SiegeSystemFix-1.0.0.jar",
+      "size": 19421,
+      "sha1": "27252f53af6822f466227bb7d54043583631b8e3",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-27252f53af6822f466227bb7d54043583631b8e3.jar"
+    },
+    {
+      "path": "mods/siegeweapons-1.20.1-0.2.5.jar",
+      "size": 1040867,
+      "sha1": "f4ae32159b78d6d5e9f1c11588107678cd1151bd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-f4ae32159b78d6d5e9f1c11588107678cd1151bd.jar"
+    },
+    {
+      "path": "mods/siegeworks-0.7.0-fix.2.jar",
+      "size": 2098580,
+      "sha1": "9d8eb2be1a3e7de1647087af0e98edd676de1e0f",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-9d8eb2be1a3e7de1647087af0e98edd676de1e0f.jar"
+    },
+    {
+      "path": "mods/sit-1.20.1-1.3.5.jar",
+      "size": 14510,
+      "sha1": "228fa17d1bbacbc3e49c20e6d9b91050011f6ee2",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-228fa17d1bbacbc3e49c20e6d9b91050011f6ee2.jar"
+    },
+    {
+      "path": "mods/smallships-2.0.2-forge-1.20.1.jar",
+      "size": 2964478,
+      "sha1": "f2721b59e7fe3f6c9423f3f4b70c54bec21412d3",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-f2721b59e7fe3f6c9423f3f4b70c54bec21412d3.jar"
+    },
+    {
+      "path": "mods/smallships_viking_addon-1.0.1-forge-1.20.1.jar",
+      "size": 332500,
+      "sha1": "13547a40bcfeff2dd151af535499758882368fbd",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-13547a40bcfeff2dd151af535499758882368fbd.jar"
+    },
+    {
+      "path": "mods/SoifAeterna.jar",
+      "size": 220762,
+      "sha1": "de1c5adad2a77c7f6e168f2df6e7b82d9c3db719",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-de1c5adad2a77c7f6e168f2df6e7b82d9c3db719.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-forge-1.20.1-1.4.10.jar",
+      "size": 203819,
+      "sha1": "629e987b2a0c9342a31dfdef67590f228d949c34",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-629e987b2a0c9342a31dfdef67590f228d949c34.jar"
+    },
+    {
+      "path": "mods/structurize-1.20.1-1.0.818.jar",
+      "size": 1129459,
+      "sha1": "432c949c9023aedc84f8c40b8b629e2357e506de",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-432c949c9023aedc84f8c40b8b629e2357e506de.jar"
+    },
+    {
+      "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
+      "size": 13687393,
+      "sha1": "cca362c149570e3926aac82be199d66aaf94928a",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-cca362c149570e3926aac82be199d66aaf94928a.jar"
+    },
+    {
+      "path": "mods/TempératureAeterna-2.4.3.2.jar",
+      "size": 2706951,
+      "sha1": "111a9bb2344e275fa8b8e01b2d19613c2faf3dfe",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-111a9bb2344e275fa8b8e01b2d19613c2faf3dfe.jar"
+    },
+    {
+      "path": "mods/tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
+      "size": 715179,
+      "sha1": "b7df8fec6b076b9b1755754f03fde08349d221d1",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-b7df8fec6b076b9b1755754f03fde08349d221d1.jar"
+    },
+    {
+      "path": "mods/twoplayersonehorse-forge-1.20.1-1.0.3.jar",
+      "size": 24342,
+      "sha1": "95c9c0e3f5e38b756fd7e4d77a9f029d920602ef",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-95c9c0e3f5e38b756fd7e4d77a9f029d920602ef.jar"
+    },
+    {
+      "path": "mods/VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+      "size": 82557,
+      "sha1": "563804910a7ebb1082c1eedca363b16e2c572459",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-563804910a7ebb1082c1eedca363b16e2c572459.jar"
+    },
+    {
+      "path": "mods/voicechat-forge-1.20.1-2.6.21.jar",
+      "size": 4918879,
+      "sha1": "77ae96b41c9328213659991c113a6e13c95724ba",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-77ae96b41c9328213659991c113a6e13c95724ba.jar"
+    },
+    {
+      "path": "mods/workers-1.20.1-2.0.3.jar",
+      "size": 1316715,
+      "sha1": "1f68527132995485145433b07cd459fb4b602d06",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-1f68527132995485145433b07cd459fb4b602d06.jar"
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.44.2.jar",
+      "size": 1421224,
+      "sha1": "d7cd24554d9c361b2d8d3efac2cb1408f118917d",
+      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d7cd24554d9c361b2d8d3efac2cb1408f118917d.jar"
     }
   ],
-  "removeFiles": [
-    "mods/MenuAeterna-Final-v2.jar",
-    "mods/recruits-1.20.1-1.15.2-commandement-refait.jar",
-    "mods/recruits-1.20.1-1.15.2-commandement-medieval.jar",
-    "mods/multipiston-1.20-1.2.43-RELEASE.jar",
-    "mods/AeternaInventory-1.0.0.jar"
-  ],
+  "removeFiles": [],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
   },
@@ -746,226 +639,5 @@
   "deleteExtraIn": [
     "mods"
   ],
-  "optionalMods": [
-    {
-      "id": "xaeros-minimap",
-      "requires": [],
-      "name": "Minimap de Xaero",
-      "description": "Une minimap dans le coin de l’écran, avec les points de repère que tu poses.",
-      "version": "forge-1.20.1-26.4.2",
-      "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
-      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/A1JacFsh/xaerominimap-forge-1.20.1-26.4.2.jar",
-      "sha1": "8f5f747a33e787aaa3827b00eb0ad098966499ff",
-      "size": 2195245,
-      "page": "https://modrinth.com/mod/xaeros-minimap"
-    },
-    {
-      "id": "jade",
-      "requires": [],
-      "name": "Jade",
-      "description": "Affiche le nom du bloc ou de la créature que tu regardes, et son état.",
-      "version": "11.13.3+forge",
-      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
-      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
-      "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384",
-      "size": 553487,
-      "page": "https://modrinth.com/mod/jade"
-    },
-    {
-      "id": "just-zoom",
-      "requires": [
-        {
-          "id": "konkrete",
-          "name": "Konkrete",
-          "version": "1.8.0-1.20-1.20.1-forge",
-          "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-          "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-          "sha1": "2019d821bed9071daabed43979433a5473ceee49",
-          "size": 625185
-        }
-      ],
-      "name": "Zoom",
-      "description": "Une touche pour zoomer au loin, comme avec une longue-vue.",
-      "version": "2.1.1-1.20.1-forge",
-      "path": "mods/justzoom_forge_2.1.1_MC_1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/HrSzoCLd/justzoom_forge_2.1.1_MC_1.20.1.jar",
-      "sha1": "8bbcdfb61e9f0f738af0efff12c93b8f9daf2fb0",
-      "size": 204574,
-      "page": "https://modrinth.com/mod/just-zoom"
-    },
-    {
-      "id": "sound-physics-remastered",
-      "requires": [],
-      "name": "Acoustique réaliste",
-      "description": "Écho dans les grottes, sons étouffés derrière les murs. Très immersif.",
-      "version": "forge-1.20.1-1.5.1",
-      "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
-      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
-      "sha1": "944b4673bcab118f411d050b2cd6b693262bb664",
-      "size": 206984,
-      "page": "https://modrinth.com/mod/sound-physics-remastered"
-    },
-    {
-      "id": "legendary-tooltips",
-      "requires": [
-        {
-          "id": "iceberg",
-          "name": "Iceberg",
-          "version": "1.1.25",
-          "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
-          "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/BQ8rJPXV/Iceberg-1.20.1-forge-1.1.25.jar",
-          "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b",
-          "size": 134551
-        },
-        {
-          "id": "prism-lib",
-          "name": "Prism",
-          "version": "1.0.5",
-          "path": "mods/Prism-1.20.1-forge-1.0.5.jar",
-          "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/FFyss87M/Prism-1.20.1-forge-1.0.5.jar",
-          "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3",
-          "size": 52205
-        }
-      ],
-      "name": "Infobulles améliorées",
-      "description": "Des infobulles d’objets plus lisibles et plus soignées.",
-      "version": "1.4.5",
-      "path": "mods/LegendaryTooltips-1.20.1-forge-1.4.5.jar",
-      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/JhxD2e6J/LegendaryTooltips-1.20.1-forge-1.4.5.jar",
-      "sha1": "7d83a56572d333ea352706872f565b8b8537085c",
-      "size": 55258,
-      "page": "https://modrinth.com/mod/legendary-tooltips"
-    },
-    {
-      "id": "better-advancements",
-      "requires": [],
-      "name": "Progrès améliorés",
-      "description": "Un écran de progrès plus clair et plus agréable à parcourir.",
-      "version": "0.6.0.73",
-      "path": "mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
-      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/zKOCnRdK/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
-      "sha1": "a62ed641fe95d9fea041dea8689f5a037aece597",
-      "size": 100436,
-      "page": "https://modrinth.com/mod/better-advancements"
-    },
-    {
-      "id": "betterf3",
-      "requires": [],
-      "name": "Écran technique",
-      "description": "Remplace l’écran F3 par un affichage lisible et configurable.",
-      "version": "7.0.2",
-      "path": "mods/BetterF3-7.0.2-Forge-1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/xo6HmgWj/BetterF3-7.0.2-Forge-1.20.1.jar",
-      "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d",
-      "size": 468517,
-      "page": "https://modrinth.com/mod/betterf3"
-    },
-    {
-      "id": "toast-control",
-      "requires": [
-        {
-          "id": "placebo",
-          "name": "Placebo",
-          "version": "8.6.3",
-          "path": "mods/Placebo-1.20.1-8.6.3.jar",
-          "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
-          "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f",
-          "size": 282474
-        }
-      ],
-      "name": "Contrôle des notifications",
-      "description": "Choisis quelles notifications apparaissent en haut de l’écran.",
-      "version": "8.0.3",
-      "path": "mods/ToastControl-1.20.1-8.0.3.jar",
-      "url": "https://cdn.modrinth.com/data/CnOG2wlS/versions/q8jNIVj8/ToastControl-1.20.1-8.0.3.jar",
-      "sha1": "e9ef48672f01b076ea3b8c7c5e6a139c2491a67c",
-      "size": 26957,
-      "page": "https://modrinth.com/mod/toast-control"
-    },
-    {
-      "id": "full-brightness-toggle",
-      "requires": [
-        {
-          "id": "collective",
-          "name": "Collective",
-          "version": "1.20.1-8.39-fabric+forge+neo",
-          "path": "mods/collective-1.20.1-8.39.jar",
-          "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/ZrHXYjUf/collective-1.20.1-8.39.jar",
-          "sha1": "4622cf120fd3eb82972dc6634d6a5910d04e3c91",
-          "size": 745947
-        }
-      ],
-      "name": "Luminosité maximale",
-      "description": "La touche G éclaire tout : grottes, donjons et nuits deviennent parfaitement visibles.",
-      "version": "1.20.1-4.4-fabric+forge+neo",
-      "path": "mods/fullbrightnesstoggle-1.20.1-4.4.jar",
-      "url": "https://cdn.modrinth.com/data/aEK1KhsC/versions/Yu8lFWWG/fullbrightnesstoggle-1.20.1-4.4.jar",
-      "sha1": "1a2b5334bc9ca96ab7ebc977c777ecb1dacc6d03",
-      "size": 29563,
-      "page": "https://modrinth.com/mod/full-brightness-toggle"
-    },
-    {
-      "id": "forgematica",
-      "requires": [
-        {
-          "id": "mafglib",
-          "name": "MaFgLib",
-          "version": "0.1.14-mc1.20.1",
-          "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
-          "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v1/MaFgLib-0.1.14-mc1.20.1.jar",
-          "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244",
-          "size": 521709
-        }
-      ],
-      "name": "Forgematica",
-      "description": "Consulte et place des schémas de construction en jeu. Mod client uniquement.",
-      "version": "0.1.13-mc1.20.1",
-      "path": "mods/Forgematica-0.1.13-mc1.20.1.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/912441/files/6438641/download",
-      "sha1": "d235d2ac0ce0143425d4d1e3d9a32d32fc994a93",
-      "size": 997501,
-      "page": "https://www.curseforge.com/minecraft/mc-mods/forgematica/files/6438641"
-    },
-    {
-      "id": "journeymap",
-      "requires": [],
-      "name": "JourneyMap",
-      "description": "Carte en temps réel avec minimap, carte plein écran et marqueurs. Évite de l’activer avec la minimap de Xaero si tu ne veux pas deux cartes à l’écran.",
-      "version": "forge-1.20.1-6.0.7",
-      "path": "mods/journeymap-forge-1.20.1-6.0.7.jar",
-      "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/HWDC99DO/journeymap-forge-1.20.1-6.0.7.jar",
-      "sha1": "fb9411d6d516f604a8fa63ba505205d813d7caa1",
-      "size": 4353808,
-      "page": "https://modrinth.com/plugin/journeymap/version/1.20.1-6.0.7%2Bforge"
-    },
-    {
-      "id": "inventory-profiles-next",
-      "requires": [
-        {
-          "id": "libipn",
-          "name": "libIPN",
-          "version": "4.0.2",
-          "path": "mods/libIPN-forge-1.20-4.0.2.jar",
-          "url": "https://www.curseforge.com/api/v1/mods/679177/files/5208511/download",
-          "sha1": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5"
-        },
-        {
-          "id": "kotlin-for-forge",
-          "name": "Kotlin for Forge",
-          "version": "4.11.0",
-          "path": "mods/kotlinforforge-4.11.0-all.jar",
-          "url": "https://www.curseforge.com/api/v1/mods/351264/files/5402061/download",
-          "sha1": "1fd8acfd75a2be2dc3cdcc7e816482b2e427d6e5"
-        }
-      ],
-      "name": "Inventory Profiles Next",
-      "description": "Trie automatiquement ton inventaire, déplace les objets et permet de verrouiller des emplacements. Mod client facultatif.",
-      "version": "1.10.20",
-      "path": "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
-      "url": "https://www.curseforge.com/api/v1/mods/495267/files/7565992/download",
-      "size": 1457354,
-      "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
-      "page": "https://modrinth.com/mod/inventory-profiles-next/version/forge-1.20.1-1.10.20"
-    }
-  ]
+  "optionalMods": []
 }
