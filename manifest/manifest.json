@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.30",
+  "modpackVersion": "1.0.31",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -459,12 +459,6 @@
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-3a9320d0a36029dc1113792d88de9edd6f7a622c.jar"
     },
     {
-      "path": "mods/recraftquests-forge-1.20.1-1.1.7.jar",
-      "size": 636988,
-      "sha1": "56bc2a0df696e896e6de798677e02ef5bda3de64",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-56bc2a0df696e896e6de798677e02ef5bda3de64.jar"
-    },
-    {
       "path": "mods/Recruits Siege Compatibility-2.1.0.jar",
       "size": 77665,
       "sha1": "562c502cac57f4e6c437a99c7c6888e364446405",
@@ -616,7 +610,8 @@
     }
   ],
   "removeFiles": [
-    "mods/PêcheAeterna-3.0-server-test.jar"
+    "mods/PêcheAeterna-3.0-server-test.jar",
+    "mods/recraftquests-forge-1.20.1-1.1.7.jar"
   ],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
