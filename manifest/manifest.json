@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.29",
+  "modpackVersion": "1.0.30",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -453,12 +453,6 @@
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d2e79bc84f0f2e75e3212ab236af08528117b213.jar"
     },
     {
-      "path": "mods/PêcheAeterna-3.0-server-test.jar",
-      "size": 857267,
-      "sha1": "4016205f41f976e12c7383c71a4018fa643400a4",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-4016205f41f976e12c7383c71a4018fa643400a4.jar"
-    },
-    {
       "path": "mods/ranksandtitles-1.2.0.jar",
       "size": 68848,
       "sha1": "3a9320d0a36029dc1113792d88de9edd6f7a622c",
@@ -621,7 +615,9 @@
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d7cd24554d9c361b2d8d3efac2cb1408f118917d.jar"
     }
   ],
-  "removeFiles": [],
+  "removeFiles": [
+    "mods/PêcheAeterna-3.0-server-test.jar"
+  ],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
   },
