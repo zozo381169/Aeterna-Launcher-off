@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.32",
+  "modpackVersion": "1.0.33",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -97,12 +97,6 @@
       "size": 15060263,
       "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499",
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-25ee2a0846059d8f21d28b94b7e0229b60cb5499.jar"
-    },
-    {
-      "path": "mods/Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
-      "size": 1314545,
-      "sha1": "9fb8423c3963ddd3449c480daae7d81e72632762",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-9fb8423c3963ddd3449c480daae7d81e72632762.jar"
     },
     {
       "path": "mods/cloth-config-11.1.136-forge.jar",
@@ -289,12 +283,6 @@
       "size": 916083,
       "sha1": "e576dd7b0372d96e89a8b5abc1a928e289e56bee",
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-e576dd7b0372d96e89a8b5abc1a928e289e56bee.jar"
-    },
-    {
-      "path": "mods/identitemedievale-1.2.0.jar",
-      "size": 136841,
-      "sha1": "22a1e883a154534bf5e5f8dc650c2c9e13177c2f",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-22a1e883a154534bf5e5f8dc650c2c9e13177c2f.jar"
     },
     {
       "path": "mods/IntroAeterna.jar",
@@ -601,11 +589,31 @@
       "size": 1421224,
       "sha1": "d7cd24554d9c361b2d8d3efac2cb1408f118917d",
       "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-d7cd24554d9c361b2d8d3efac2cb1408f118917d.jar"
+    },
+    {
+      "path": "mods/identitemedievale-1.2.1.jar",
+      "size": 201574,
+      "sha1": "c408af9f8629950238e2c8d9b6bc448fd8a499b5",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/identitemedievale-1.2.1.jar"
+    },
+    {
+      "path": "mods/Cinematic-Interaction-Forge-1.20.1-0.18.30-Aeterna.jar",
+      "size": 1315544,
+      "sha1": "8ad5b0489e9696900c70da4446741376b310a7ad",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/Cinematic-Interaction-Forge-1.20.1-0.18.30-Aeterna.jar"
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.20.0.129.jar",
+      "size": 1409642,
+      "sha1": "eba88424bd28c8bce0e49da13ada71cd47148b47",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/jei-1.20.1-forge-15.20.0.129.jar"
     }
   ],
   "removeFiles": [
     "mods/PêcheAeterna-3.0-server-test.jar",
-    "mods/recraftquests-forge-1.20.1-1.1.7.jar"
+    "mods/recraftquests-forge-1.20.1-1.1.7.jar",
+    "mods/Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
+    "mods/identitemedievale-1.2.0.jar"
   ],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
