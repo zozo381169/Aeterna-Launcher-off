@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.33",
+  "modpackVersion": "1.0.34",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -607,6 +607,12 @@
       "size": 1409642,
       "sha1": "eba88424bd28c8bce0e49da13ada71cd47148b47",
       "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/jei-1.20.1-forge-15.20.0.129.jar"
+    },
+    {
+      "path": "mods/craftaeterna-forge-1.20.1.jar",
+      "sha1": "d4bf53bfa661302a06f2911b8c7e5a9853262fc2",
+      "size": 17578,
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/craftaeterna-forge-1.20.1.jar"
     }
   ],
   "removeFiles": [
