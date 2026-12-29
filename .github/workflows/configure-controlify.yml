@@ -72,6 +72,8 @@ jobs:
           catalogue.append(mod)
           key = '"optionalMods":'
           start = raw.index(key) + len(key)
+          while raw[start].isspace():
+              start += 1
           _, end = json.JSONDecoder().raw_decode(raw[start:])
           raw = raw[:start] + json.dumps(catalogue, ensure_ascii=False, separators=(",", ":")) + raw[start+end:]
           assert json.loads(raw)["optionalMods"][-1]["sha1"] == main["sha1"]
