@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.37",
+  "modpackVersion": "1.0.38",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -637,12 +637,6 @@
       "size": 29847,
       "sha1": "5ee64252098b75f7f3a8a5fb47295d153027e12c",
       "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/Aeterna-Atelier-1.0.0.jar"
-    },
-    {
-      "path": "mods/easy_npc_bundle-forge-1.20.1-7.25.0.jar",
-      "size": 24115,
-      "sha1": "cb7ced2eb7e200c363dd2b01dac19b96e8445d91",
-      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/easy_npc_bundle-forge-1.20.1-7.25.0.jar"
     }
   ],
   "removeFiles": [
