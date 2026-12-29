@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.35",
+  "modpackVersion": "1.0.36",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -625,6 +625,12 @@
       "size": 18864,
       "sha1": "7fe1e0544ed61148ee47f09058bbcf9f42382ef5",
       "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/4f8c67f3b5303d737c3c4ac72d0344d51fba8fef/mods/StagedCrops-Forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/dynamiclights-1.20.1.3.jar",
+      "size": 49779,
+      "sha1": "560cdade6e0d2a2df372e7f2ed3262a9bdb26c53",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/4f8c67f3b5303d737c3c4ac72d0344d51fba8fef/mods/dynamiclights-1.20.1.3.jar"
     }
   ],
   "removeFiles": [
@@ -632,7 +638,8 @@
     "mods/recraftquests-forge-1.20.1-1.1.7.jar",
     "mods/Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
     "mods/identitemedievale-1.2.0.jar",
-    "mods/hammers-2.0-forge-1.20.1.1.jar"
+    "mods/hammers-2.0-forge-1.20.1.1.jar",
+    "mods/dynamiclights-1.20.1.2.jar"
   ],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
