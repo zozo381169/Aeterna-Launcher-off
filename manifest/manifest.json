@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.34",
+  "modpackVersion": "1.0.35",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -613,13 +613,26 @@
       "sha1": "d4bf53bfa661302a06f2911b8c7e5a9853262fc2",
       "size": 17578,
       "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/refs/heads/test/manifestes-v1/mods/craftaeterna-forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/hammers-2.0-forge-1.20.1-atelier.jar",
+      "size": 146409,
+      "sha1": "3a931db694f1e4afe3df55b685fd0c5e34f9a836",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/4f8c67f3b5303d737c3c4ac72d0344d51fba8fef/mods/hammers-2.0-forge-1.20.1-atelier.jar"
+    },
+    {
+      "path": "mods/StagedCrops-Forge-1.20.1.jar",
+      "size": 18864,
+      "sha1": "7fe1e0544ed61148ee47f09058bbcf9f42382ef5",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/4f8c67f3b5303d737c3c4ac72d0344d51fba8fef/mods/StagedCrops-Forge-1.20.1.jar"
     }
   ],
   "removeFiles": [
     "mods/PêcheAeterna-3.0-server-test.jar",
     "mods/recraftquests-forge-1.20.1-1.1.7.jar",
     "mods/Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
-    "mods/identitemedievale-1.2.0.jar"
+    "mods/identitemedievale-1.2.0.jar",
+    "mods/hammers-2.0-forge-1.20.1.1.jar"
   ],
   "links": {
     "discord": "https://discord.gg/4pbGYUH7td"
