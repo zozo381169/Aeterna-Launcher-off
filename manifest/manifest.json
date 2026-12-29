@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.38",
+  "modpackVersion": "1.0.39",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -10,9 +10,9 @@
   "files": [
     {
       "path": "mods/Aeterna-1.1.1.jar",
-      "size": 1494727,
-      "sha1": "7a2422210e82f573cd4d6f82157cbd233ae045ef",
-      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/Aeterna-1.1.1.jar"
+      "size": 1494651,
+      "sha1": "299f9e37c5ab1806a374be69a8f09f753c50c238",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/921989668e548982f63174c43739a200154f4a7a/mods/Aeterna-1.1.1.jar"
     },
     {
       "path": "mods/aeterna_calendar-forge-1.20.1-1.0.0.jar",
