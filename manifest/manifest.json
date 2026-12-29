@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.36",
+  "modpackVersion": "1.0.37",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.10",
   "server": {
@@ -10,9 +10,9 @@
   "files": [
     {
       "path": "mods/Aeterna-1.1.1.jar",
-      "size": 1465817,
-      "sha1": "6b778aa3117aac17ea1baab5213a61848545963c",
-      "url": "https://github.com/zozo381169/Aeterna-Launcher-off/releases/download/mods-aeterna-v2/mod-6b778aa3117aac17ea1baab5213a61848545963c.jar"
+      "size": 1494727,
+      "sha1": "7a2422210e82f573cd4d6f82157cbd233ae045ef",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/Aeterna-1.1.1.jar"
     },
     {
       "path": "mods/aeterna_calendar-forge-1.20.1-1.0.0.jar",
@@ -631,6 +631,18 @@
       "size": 49779,
       "sha1": "560cdade6e0d2a2df372e7f2ed3262a9bdb26c53",
       "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/4f8c67f3b5303d737c3c4ac72d0344d51fba8fef/mods/dynamiclights-1.20.1.3.jar"
+    },
+    {
+      "path": "mods/Aeterna-Atelier-1.0.0.jar",
+      "size": 29847,
+      "sha1": "5ee64252098b75f7f3a8a5fb47295d153027e12c",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/Aeterna-Atelier-1.0.0.jar"
+    },
+    {
+      "path": "mods/easy_npc_bundle-forge-1.20.1-7.25.0.jar",
+      "size": 24115,
+      "sha1": "cb7ced2eb7e200c363dd2b01dac19b96e8445d91",
+      "url": "https://raw.githubusercontent.com/zozo381169/Aeterna-Launcher-off/74fbf5d23af8e22b90ad61850391f9a5c2b47686/mods/easy_npc_bundle-forge-1.20.1-7.25.0.jar"
     }
   ],
   "removeFiles": [
