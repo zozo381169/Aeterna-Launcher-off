@@ -886,6 +886,28 @@
       "size": 1457354,
       "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
       "page": "https://modrinth.com/mod/inventory-profiles-next/version/forge-1.20.1-1.10.20"
+    },
+    {
+      "id": "controlify",
+      "requires": [
+        {
+          "version": "3.6.6+1.20.1-forge",
+          "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
+          "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
+          "size": 1105891,
+          "id": "1eAoo2KR",
+          "name": "YetAnotherConfigLib (YACL)"
+        }
+      ],
+      "name": "Controlify",
+      "description": "Ajoute la prise en charge des manettes sur Minecraft Java.",
+      "version": "2.1.8-mc1.20.1-forge",
+      "path": "mods/controlify-forgified-2.1.8-mc1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/G2K5sLls/versions/GP3WtCzF/controlify-forgified-2.1.8-mc1.20.1-forge.jar",
+      "sha1": "41251ee1fde56dc6af8b51ab12c267c83c91887f",
+      "size": 6983756,
+      "page": "https://modrinth.com/mod/controlify-forgified"
     }
   ]
 }
