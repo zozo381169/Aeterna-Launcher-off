@@ -26,7 +26,14 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import re
-          for p in Path("extracted").rglob("*"):
+          for name in ("src/shared/config.js", "src/main/game/modpack.js"):
+              p = Path("extracted") / name
+              lines = p.read_text().splitlines()
+              print("SOURCE", name)
+              for i, line in enumerate(lines):
+                  if re.search(r"branch:|distOwner:|dist:|manifestUrl|async function fetchManifest|config\\.manifest|fetch\\(", line, re.I):
+                      print(i+1, line.strip())
+          for p in []:
               if not p.is_file() or p.suffix.lower() not in (".js", ".json", ".html", ".cjs", ".mjs") or p.stat().st_size > 12000000:
                   continue
               try: s = p.read_text(errors="replace")
