@@ -31,7 +31,7 @@ jobs:
               lines = p.read_text().splitlines()
               print("SOURCE", name)
               for i, line in enumerate(lines):
-                  if re.search(r"branch:|distOwner:|dist:|manifestUrl|async function fetchManifest|config\\.manifest|fetch\\(", line, re.I):
+                  if any(k in line for k in ("branch:", "distOwner:", "dist:", "manifestUrl", "fetchManifest", "config.manifest", "fetch(")):
                       print(i+1, line.strip())
           for p in []:
               if not p.is_file() or p.suffix.lower() not in (".js", ".json", ".html", ".cjs", ".mjs") or p.stat().st_size > 12000000:
